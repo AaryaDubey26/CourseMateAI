@@ -1,0 +1,51 @@
+Linear Regression – Short Notes
+
+1. Definition
+
+* Technique to predict continuous values (numbers)
+* Finds relation between input (X) and output (Y)
+
+2. Equation
+   y = mx + c
+
+* m: slope (rate of change)
+* c: intercept (starting value)
+
+3. Types
+
+* Simple Linear Regression → one input
+* Multiple Linear Regression → multiple inputs
+
+4. Goal
+
+* Find best line that minimizes error (difference between actual and predicted)
+
+5. Error Function
+
+* Mean Squared Error (MSE) → average of squared errors
+
+6. Training Method
+
+* Gradient Descent (method to reduce error step-by-step)
+
+7. Assumptions
+
+* Linear relationship
+* No extreme outliers
+* Low multicollinearity (features not dependent)
+
+8. Advantages
+
+* Simple and fast
+* Easy to interpret
+
+9. Disadvantages
+
+* Not good for non-linear data
+* Sensitive to outliers
+
+10. Examples
+
+* House price prediction
+* Salary prediction
+* Sales forecasting
