@@ -5,8 +5,8 @@ from langchain_chroma import Chroma
 from langchain_core.prompts import ChatPromptTemplate
 
 # 1. Page Configuration & Setup
-st.set_page_config(page_title="NoteSage AI", page_icon="📝")
-st.title("📝 NoteSage · Document Intelligence")
+st.set_page_config(page_title="CourseMateAI", page_icon="📝")
+st.title("📝 CourseMateAI · Document Intelligence")
 load_dotenv()
 
 # 2. Cache resources to prevent reloading on every click
@@ -33,7 +33,7 @@ def initialize_rag():
     prompt_template = ChatPromptTemplate.from_messages([
         (
             "system",
-            """You are NoteSage, a precise document intelligence assistant.
+            """You are CourseMateAI, a precise document intelligence assistant.
             Answer ONLY from the provided context. Be concise and direct.
             If the answer is not present in the context, say:
             "This information is not present in the document." """,
@@ -58,7 +58,7 @@ for message in st.session_state.messages:
         st.markdown(message["content"])
 
 # 5. Chat Input
-if query := st.chat_input("Ask NoteSage about your documents..."):
+if query := st.chat_input("Ask CourseMateAI about your documents..."):
     # User Message
     st.session_state.messages.append({"role": "user", "content": query})
     with st.chat_message("user"):
