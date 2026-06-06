@@ -93,6 +93,6 @@ streamlit run main.py
 ## Contributing
 Feel free to fork this project and submit pull requests for any features or improvements!
 
-## 📄 License
+## License
 This project is licensed under the MIT License.
 
