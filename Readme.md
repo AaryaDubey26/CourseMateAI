@@ -1,10 +1,10 @@
-# CourseMateAI 📝
+# CourseMateAI 
 
 > **CourseMateAI** is a precise document intelligence assistant powered by **Mistral AI** and **RAG (Retrieval-Augmented Generation)**. It allows you to chat with your PDF documents, providing concise and direct answers based solely on the provided context.
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Precise Retrieval**: Uses MMR (Maximum Marginal Relevance) to find the most relevant document chunks.
 - **Mistral AI Powered**: Leverages `mistral-small` for reasoning and `mistral-embed` for high-quality embeddings.
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠️ Project Structure
+## Project Structure
 
 ```text
 CourseMateAI-final/
@@ -29,7 +29,7 @@ CourseMateAI-final/
 
 ---
 
-## 🧪 Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -41,7 +41,7 @@ CourseMateAI-final/
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
 ### 1. Clone the Repository
 ```bash
@@ -74,7 +74,7 @@ MISTRAL_API_KEY=your_mistral_api_key_here
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### Step 1: Initialize the Database
 Before running the app, you need to index your documents. By default, `create_database.py` is set to process `Sample Data/GRU.pdf`.
@@ -90,9 +90,9 @@ streamlit run main.py
 
 ---
 
-## 🤝 Contributing
+## Contributing
 Feel free to fork this project and submit pull requests for any features or improvements!
 
-## 📄 License
+## License
 This project is licensed under the MIT License.
 
